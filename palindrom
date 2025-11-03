@@ -1,0 +1,38 @@
+/******************************************************************************
+
+                            Online C Compiler.
+                Code, Compile, Run and Debug C program online.
+Write your code in this editor and press "Run" button to compile and execute it.
+
+*******************************************************************************/
+
+#include <stdio.h>
+
+void main()
+{
+   
+    int num, reversed = 0, remainder, original;
+
+    printf("Enter a number: ");
+    scanf("%d", &num);
+
+    original = num;  // store original number
+    //printf(" my div %d\n",num/10);
+    // printf("my remainder %d\n",num%10);
+
+    // Reverse the number using for loop
+    for ( ; num != 0; num = num / 10) {
+        printf("my remainder %d\n",num%10);
+        remainder = num % 10;
+        reversed = reversed * 10 + remainder;
+    }
+
+    // Check palindrome
+    if (original == reversed)
+        printf("%d is a palindrome number.\n", original);
+    else
+        printf("%d is not a palindrome number.\n", original);
+
+   
+    
+}
